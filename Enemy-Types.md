@@ -22,7 +22,7 @@ Each enemy in this list will have a overall behavior type, which will call other
 
     * Move Type: Charge if within 6 tiles, Random Toward otherwise.
 
-    * Specials: cannot be damaged from the front (as defined by the direction the monster is moving or attacking).
+    * Specials: cannot be damaged from the front (as defined by the direction the monster is moving or attacking).  Requires three hits to kill.
 
 * Spear Thing(?) (Luxury Feature)
 
