@@ -18,11 +18,9 @@ Enemies each have an overall behavior script that calls movement and/or attack s
 
     * The monster has a countdown timer that begins at X and decrements each beat.  If the monster’s countdown timer reaches zero, then attack and reset the monster’s countdown timer to X.
 
-
 ***
 
-
-**Move and/or Attack Behaviors: **
+**Movement Behaviors: **
 
 
 Basic Movement:
@@ -50,7 +48,6 @@ Basic Movement:
 * Sidestep (Luxury Feature)
 
     * Take a modified Random Towards step, eliminating any tiles containing or adjacent to other monsters from the random selection (this may result in no step being taken).
-
 
 Advanced Movement:
 
