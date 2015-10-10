@@ -55,10 +55,6 @@ Enemies each have an overall behavior script that calls movement and/or attack s
 
     * Repeat [basic movement type] X times.
 
-* Range-Dependent (Luxury Feature)
-
-    * If the distance to the player is less than X tiles, [call basic movement type].  Otherwise, [call other basic movement type].
-
 * Boo (Luxury Feature)
 
     * If the player is facing toward (attacking towards or, if not attacking, moving towards) the monster, then do not move.  Otherwise, [call basic movement type]
@@ -68,6 +64,9 @@ Enemies each have an overall behavior script that calls movement and/or attack s
     * If the player is within X tiles, make a linear move directly onto the player’s tile.  Otherwise, [call basic movement type].
 
 
+* Range-Dependent (Luxury Feature **Low Priority**)
+
+    * If the distance to the player is less than X tiles, [call basic movement type].  Otherwise, [call other basic movement type].
 ***
 
 
