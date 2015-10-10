@@ -3,6 +3,7 @@ Enemies each have an overall behaviour script that calls movement and/or attack 
 Overall Behaviours:
 
 * Random strikes
+
 ** Has a X in Y chance of attacking on each beat.
 Strike when near
 If the player is within X tiles, attack.
