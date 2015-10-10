@@ -2,7 +2,7 @@
 
 The first step is to set up your development environment by installing the tools and downloading the code. If you have any issues at all, be sure to reach out to me at ehgoodenough@gmail.com.
 
-## Installing the Tools ##
+## Installing the tools ##
 
 #### NodeJS ####
 
@@ -27,11 +27,7 @@ To test that you've installed everything correctly, try to access it from the te
 
 Chrome is an awesome browser. And although our game will be playable on all the browsers, we particularly support Chrome, since we're bundling the game with the chromium executable. You can install it via [www.google.com/chrome](https://www.google.com/chrome).
 
-#### Atom? ####
-
-Atom is an awesome editor. If you don't have a plain-text editor yet, now is a good time to install one! You can use whatever you want, but I recommend Atom. But again, you can use whatever you're most comfortable with.
-
-## Downloading the Code ##
+## Downloading the code ##
 
 #### Forking ####
 
