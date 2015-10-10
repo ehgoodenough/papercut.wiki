@@ -1,3 +1,5 @@
+# Installing and Downloading #
+
 The first step is to set up your development environment by installing the tools and downloading the code. If you have any issues at all, be sure to reach out to me at ehgoodenough@gmail.com.
 
 ## Installing the Tools ##
