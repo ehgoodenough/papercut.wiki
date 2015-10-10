@@ -3,9 +3,12 @@ Enemies each have an overall behaviour script that calls movement and/or attack 
 Overall Behaviours:
 
 * Random strikes
+
 *     Has a X in Y chance of attacking on each beat.
-Strike when near
-If the player is within X tiles, attack.
+
+* Strike when near
+
+*    If the player is within X tiles, attack.
 Strike when player within direct orthogonal line (Luxury)
 If the player’s tx or ty value is the same as the monster, then attack.
 Strike every X turns (Luxury)
