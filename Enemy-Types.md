@@ -4,7 +4,7 @@ Each enemy in this list will have a overall behavior type, which will call other
 
     * Cannot attack while moving.
 
-    * Overall Behavior: Strike randomly (1 in 3 chance to attack).
+    * Overall Behavior: Random strikes (1 in 3 chance to attack).
 
     * Attack Type: Narrow.
 
