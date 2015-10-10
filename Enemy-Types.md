@@ -47,3 +47,27 @@ Each enemy in this list will have a overall behavior type, which will call other
     * Move Type: Random Away.
 
     * Specials: None.
+
+* Assassin Thing(?) (Luxury Feature)
+
+    * **Can** attack while moving.
+
+    * Overall Behavior: Strike when near (within 1 tile of player).
+
+    * Attack Type: Narrow.
+
+    * Move Type: Boo, otherwise (if player facing away) Repeat Toward 3 times.
+
+    * Specials: None.
+
+* Dervish Thing(?) (Luxury Feature)
+
+    * **Can** attack while moving.
+
+    * Overall Behavior: Random Strikes (1 in 2)
+
+    * Attack Type: Omnidirectional.
+
+    * Move Type: Random.
+
+    * Specials: Spawns a Delayed AoE attack when killed.
