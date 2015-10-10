@@ -4,7 +4,7 @@ Each enemy in this list will have a overall behavior type, which will call other
 
     * Cannot attack while moving.
 
-    * Overall Behavior: Strike when near (within one tile of player).
+    * Overall Behavior: Strike randomly (1 in 3 chance to attack).
 
     * Attack Type: Narrow.
 
@@ -12,4 +12,26 @@ Each enemy in this list will have a overall behavior type, which will call other
 
     * Specials: None.
 
-* Tank
+* Shield-Skeleton
+
+    * **Can** attack while moving.
+
+    * Overall Behavior: Strike when near (within one tile of player)
+
+    * Attack Type: Wide.
+
+    * Move Type: Charge if within 6 tiles, Random Toward otherwise.
+
+    * Specials: cannot be damaged from the front (as defined by the direction the monster is moving or attacking).
+
+* Spear-[thing] (Luxury Feature)
+
+    * **Can** attack while moving.
+
+    * Overall Behavior: Strike when player within direct orthogonal line.
+
+    * Attack Type: Long.
+
+    * Move Type: Maintain Orthogonal.
+
+    * Specials: None.
