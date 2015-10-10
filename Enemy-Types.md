@@ -71,3 +71,15 @@ Each enemy in this list will have a overall behavior type, which will call other
     * Move Type: Random.
 
     * Specials: Spawns a Delayed AoE attack when killed.
+
+* Archer Thing(?) (Luxury Feature)
+
+    * Cannot attack while moving.
+
+    * Overall Behavior: Strike every 4 turns.
+
+    * Attack Type: Projectile.
+
+    * Move Type: Range-Dependent; if player within 12 tiles, Random Away.  Else, Random.
+
+    * Specials: None.
