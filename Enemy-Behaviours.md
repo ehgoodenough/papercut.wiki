@@ -4,7 +4,7 @@ Overall Behaviours:
 
 * Random strikes
 
-** Has a X in Y chance of attacking on each beat.
+*     Has a X in Y chance of attacking on each beat.
 Strike when near
 If the player is within X tiles, attack.
 Strike when player within direct orthogonal line (Luxury)
