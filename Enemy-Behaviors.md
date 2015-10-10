@@ -23,7 +23,7 @@ Enemies each have an overall behavior script that calls movement and/or attack s
 **Movement Behaviors:**
 
 
-Basic Movement:
+**Basic Movement:**
 
 * Random
 
@@ -49,7 +49,7 @@ Basic Movement:
 
     * Take a modified Random Towards step, eliminating any tiles containing or adjacent to other monsters from the random selection (this may result in no step being taken).
 
-Advanced Movement:
+**Advanced Movement:**
 
 * Repetition (Luxury Feature)
 
@@ -71,7 +71,7 @@ Advanced Movement:
 ***
 
 
-Attacks:
+**Attack Behaviors:**
 
 * Long
 
