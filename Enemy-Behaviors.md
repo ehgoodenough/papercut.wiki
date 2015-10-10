@@ -63,12 +63,11 @@ Enemies each have an overall behavior script that calls movement and/or attack s
 
     * If the player is within X tiles, make a linear move directly onto the player’s tile.  Otherwise, [call basic movement type].
 
-
-* Range-Dependent (Luxury Feature **Low Priority**)
+* Range-Dependent (Luxury Feature)
 
     * If the distance to the player is less than X tiles, [call basic movement type].  Otherwise, [call other basic movement type].
-***
 
+***
 
 **Attack Behaviors:**
 
