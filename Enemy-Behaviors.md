@@ -20,7 +20,7 @@ Enemies each have an overall behavior script that calls movement and/or attack s
 
 ***
 
-**Movement Behaviors: **
+**Movement Behaviors:**
 
 
 Basic Movement:
