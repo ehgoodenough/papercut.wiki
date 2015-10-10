@@ -8,15 +8,15 @@ Overall Behaviors:
 
 * Strike when near
 
-*     If the player is within X tiles, attack.
+    * If the player is within X tiles, attack.
 
 * Strike when player within direct orthogonal line (Luxury Feature)
 
-*     If the player’s tx or ty value is the same as the monster, then attack.
+    * If the player’s tx or ty value is the same as the monster, then attack.
 
 * Strike every X turns (Luxury Feature)
 
-*     The monster has a countdown timer that begins at X and decrements each beat.  If the monster’s countdown timer reaches zero, then attack and reset the monster’s countdown timer to X.
+    * The monster has a countdown timer that begins at X and decrements each beat.  If the monster’s countdown timer reaches zero, then attack and reset the monster’s countdown timer to X.
 
 Move and/or Attack Behaviors: 
 
