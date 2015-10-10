@@ -47,7 +47,7 @@ Enemies each have an overall behavior script that calls movement and/or attack s
 
 * Sidestep (Luxury Feature)
 
-    * Take a modified Random Towards step, eliminating any tiles containing or adjacent to other monsters from the random selection (this may result in no step being taken).
+    * Take a modified Random step, eliminating any tiles containing or adjacent to other monsters from the random selection (this may result in no step being taken).
 
 **Advanced Movement:**
 
