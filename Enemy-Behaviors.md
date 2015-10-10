@@ -1,6 +1,6 @@
 Enemies each have an overall behavior script that calls movement and/or attack scripts based on various criteria (primarily distance to player).  Each of these needs to be given a boolean value (stored in the monster data and fed to the behavior function) to determine whether or not they can move AND attack.  Each script has criteria for calling attack, but if the boolean value is true then they’ll call a movement script before calling their attack script (and they’ll base their attack evaluation based on what their location will be after moving).
 
-Overall Behaviors:
+**Overall Behaviors:**
 
 * Random strikes
 
@@ -22,7 +22,7 @@ Overall Behaviors:
 ***
 
 
-Move and/or Attack Behaviors: 
+**Move and/or Attack Behaviors: **
 
 
 Basic Movement:
