@@ -18,4 +18,4 @@ Like, maybe an hour?
 
 1. [Installing and Downloading](Getting-Started-1)
 2. [Exploring and Editing](Getting-Started-2)
-3. [Sharing and Contributing](Getting-Started-3)
+3. [Contributing and Collaborating](Getting-Started-3)
