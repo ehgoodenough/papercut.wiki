@@ -16,7 +16,9 @@ Overall Behaviors:
 
 * Strike every X turns (Luxury Feature)
 
-*     The monster has a countdown timer that begins at X and decrements each beat.  If the monster’s countdown timer reaches zero, then attack and reset the monster’s countdown timer to X.
+*     The monster has a countdown timer that begins at X and decrements each beat.  
+If the monster’s countdown timer reaches zero, then attack and reset the 
+monster’s countdown timer to X.
 
 Move and/or Attack Behaviors: 
 
