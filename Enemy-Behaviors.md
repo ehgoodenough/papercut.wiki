@@ -4,7 +4,7 @@ Overall Behaviors:
 
 * Random strikes
 
-      * Has a X in Y chance of attacking on each beat.
+    * Has a X in Y chance of attacking on each beat.
 
 * Strike when near
 
@@ -24,68 +24,68 @@ Basic Movement:
 
 * Random
 
-*     Pick a completely random direction (of 8).
+    * Pick a completely random direction (of 8).
 
 * Random Toward
 
-*     Pick randomly from the three tiles closest to the player’s direction.
+    * Pick randomly from the three tiles closest to the player’s direction.
 
 * Toward (Luxury Feature)
 
-*     Find the closest adjacent tile to the player’s direction and step there.
+    * Find the closest adjacent tile to the player’s direction and step there.
 
 * Random Away (Luxury Feature)
 
-*     Pick randomly from the three tiles furthest from the player’s direction.
+    * Pick randomly from the three tiles furthest from the player’s direction.
 
 * Maintain Orthogonal (Luxury Feature)
 
-*     Find the axis on which the monster is closer to the player and take a step towards the player along that orthogonal axis.
+    * Find the axis on which the monster is closer to the player and take a step towards the player along that orthogonal axis.
 
 * Sidestep (Luxury Feature)
 
-*     Take a modified Random Towards step, eliminating any tiles containing or adjacent to other monsters from the random selection (this may result in no step being taken).
+    * Take a modified Random Towards step, eliminating any tiles containing or adjacent to other monsters from the random selection (this may result in no step being taken).
 
 Advanced Movement:
 
 * Repetition (Luxury Feature)
 
-*     Repeat [basic movement type] X times.
+    * Repeat [basic movement type] X times.
 
 * Range-Dependent (Luxury Feature)
 
-*     If the distance to the player is less than X tiles, [call basic movement type].  Otherwise, [call other basic movement type].
+    * If the distance to the player is less than X tiles, [call basic movement type].  Otherwise, [call other basic movement type].
 
 * Boo (Luxury Feature)
 
-*     If the player is facing toward (attacking towards or, if not attacking, moving towards) the monster, then do not move.  Otherwise, [call basic movement type]
+    * If the player is facing toward (attacking towards or, if not attacking, moving towards) the monster, then do not move.  Otherwise, [call basic movement type]
 
 * Charge (Luxury Feature)
 
-*     If the player is within X tiles, make a linear move directly onto the player’s tile.  Otherwise, [call basic movement type].
+    * If the player is within X tiles, make a linear move directly onto the player’s tile.  Otherwise, [call basic movement type].
 
 Attacks:
 
 * Long
 
-*     Strike two tiles in an orthogonal direction.
+    * Strike two tiles in an orthogonal direction.
 
 * Wide
 
-*     Strike three adjacent tiles in a line, centered on the target direction.
+    * Strike three adjacent tiles in a line, centered on the target direction.
 
 * Narrow
 
-*     Strike one tile in the closest orthogonal direction to the target and one tile in the closest diagonal direction.
+    * Strike one tile in the closest orthogonal direction to the target and one tile in the closest diagonal direction.
 
 * Omnidirectional (Luxury)
 
-*     Strike all adjacent tiles.
+    * Strike all adjacent tiles.
 
 * Delayed AoE (Luxury)
 
-*     Designate mark a random tile adjacent to the target (with a bomb or spell graphic?), then next beat strike that tile and all adjacent tiles.
+    * Designate mark a random tile adjacent to the target (with a bomb or spell graphic?), then next beat strike that tile and all adjacent tiles.
 
 * Projectile (Luxury)
 
-*     Spawn a projectile traveling in the direction of the target.
+    * Spawn a projectile traveling in the direction of the target.
