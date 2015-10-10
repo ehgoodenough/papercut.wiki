@@ -64,7 +64,7 @@ Each enemy in this list will have a overall behavior type, which will call other
 
     * **Can** attack while moving.
 
-    * Overall Behavior: Random Strikes (1 in 2)
+    * Overall Behavior: Random Strikes (1 in 2 chance to attack)
 
     * Attack Type: Omnidirectional.
 
