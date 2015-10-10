@@ -1,6 +1,6 @@
 Each enemy in this list will have a overall behavior type, which will call other specific behaviors.  These behaviors can be found on the [Enemy Behaviors page](https://github.com/ehgoodenough/papercut/wiki/Enemy-Behaviors).
 
-* Zombie
+* Flailing Zombie
 
     * Cannot attack while moving.
 
@@ -12,7 +12,7 @@ Each enemy in this list will have a overall behavior type, which will call other
 
     * Specials: None.
 
-* Shield-Skeleton
+* Shield Skeleton (Luxury Feature)
 
     * **Can** attack while moving.
 
@@ -24,7 +24,7 @@ Each enemy in this list will have a overall behavior type, which will call other
 
     * Specials: cannot be damaged from the front (as defined by the direction the monster is moving or attacking).
 
-* Spear-[thing] (Luxury Feature)
+* Spear [thing] (Luxury Feature)
 
     * **Can** attack while moving.
 
@@ -33,5 +33,17 @@ Each enemy in this list will have a overall behavior type, which will call other
     * Attack Type: Long.
 
     * Move Type: Maintain Orthogonal.
+
+    * Specials: None.
+
+* Sorcerer [thing] (Luxury Feature)
+
+    * Cannot attack while moving.
+
+    * Overall Behavior: Strike every 3 turns.
+
+    * Attack Type: Delayed AoE
+
+    * Move Type: Random Away.
 
     * Specials: None.
