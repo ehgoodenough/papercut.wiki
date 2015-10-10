@@ -80,6 +80,6 @@ Each enemy in this list will have a overall behavior type, which will call other
 
     * Attack Type: Projectile.
 
-    * Move Type: Range-Dependent; if player within 12 tiles, Random Away.  Else, Random.
+    * Move Type: Range-Dependent; if player within 12 tiles, Random Away.  Else, Random Sidestep.
 
     * Specials: None.
