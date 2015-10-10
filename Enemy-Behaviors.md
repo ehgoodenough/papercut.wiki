@@ -54,7 +54,7 @@ Advanced Movement:
 
 * Range-Dependent (Luxury Feature)
 
-*    If the distance to the player is less than X tiles, [call basic movement type].  Otherwise, [call other basic movement type].
+*     If the distance to the player is less than X tiles, [call basic movement type].  Otherwise, [call other basic movement type].
 
 * Boo (Luxury Feature)
 
