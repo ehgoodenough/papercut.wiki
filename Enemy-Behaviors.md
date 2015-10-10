@@ -4,7 +4,7 @@ Overall Behaviors:
 
 * Random strikes
 
-*     Has a X in Y chance of attacking on each beat.
+     Has a X in Y chance of attacking on each beat.
 
 * Strike when near
 
