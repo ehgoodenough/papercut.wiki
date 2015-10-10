@@ -8,7 +8,7 @@
 
 [Enemy Behaviors](https://github.com/ehgoodenough/papercut/wiki/Enemy-Behaviors)
 
-Enemy Types
+[Enemy Types](https://github.com/ehgoodenough/papercut/wiki/Enemy-Types)
 
 [Enemy Spawning](https://github.com/ehgoodenough/papercut/wiki/Enemy-Spawning)
 
