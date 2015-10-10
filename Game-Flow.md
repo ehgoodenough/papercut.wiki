@@ -6,6 +6,10 @@ The game will include a set series of waves followed by a boss wave; which the p
 
 (Luxury Feature) Before starting a game, the player selects a character (with special powers) as well as game mode (time attack or survival).
 
+
+***
+
+
 Terminology note: a full cycle on the time sinewave is a Beat.  Enemies make their decisions (and begin displaying any tell frames) at the start of each beat, then time slows down for the player to react, and then time speeds up at the end of the beat while the enemies execute their decisions.
 
 Terminology note: a Flux is the change in time during a beat.
