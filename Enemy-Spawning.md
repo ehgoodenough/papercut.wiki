@@ -1,0 +1,3 @@
+"Level" data will be stored as arrays of arrays of planned spawn locations, which are combined semi-randomly on level creation.  Difficulty can be set based on quantities of sets chosen and danger level of set allowed.
+
+For coding purposes, that really just means that the level loader needs to generate a few random integers from a couple of ranges that escalate over time to produce greater difficulty.  Probably X number of lower challenge sets, then a smaller Y number of higher challenge sets.  Escalating both number of sets and challenge of sets over time.
