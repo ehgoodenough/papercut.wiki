@@ -24,7 +24,7 @@ Each enemy in this list will have a overall behavior type, which will call other
 
     * Specials: cannot be damaged from the front (as defined by the direction the monster is moving or attacking).
 
-* Spear [thing] (Luxury Feature)
+* Spear Thing(?) (Luxury Feature)
 
     * **Can** attack while moving.
 
@@ -36,7 +36,7 @@ Each enemy in this list will have a overall behavior type, which will call other
 
     * Specials: None.
 
-* Sorcerer [thing] (Luxury Feature)
+* Sorcerer Thing(?) (Luxury Feature)
 
     * Cannot attack while moving.
 
