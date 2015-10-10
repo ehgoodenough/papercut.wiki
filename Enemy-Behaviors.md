@@ -18,7 +18,12 @@ Overall Behaviors:
 
     * The monster has a countdown timer that begins at X and decrements each beat.  If the monster’s countdown timer reaches zero, then attack and reset the monster’s countdown timer to X.
 
+
+***
+
+
 Move and/or Attack Behaviors: 
+
 
 Basic Movement:
 
@@ -46,6 +51,7 @@ Basic Movement:
 
     * Take a modified Random Towards step, eliminating any tiles containing or adjacent to other monsters from the random selection (this may result in no step being taken).
 
+
 Advanced Movement:
 
 * Repetition (Luxury Feature)
@@ -63,6 +69,10 @@ Advanced Movement:
 * Charge (Luxury Feature)
 
     * If the player is within X tiles, make a linear move directly onto the player’s tile.  Otherwise, [call basic movement type].
+
+
+***
+
 
 Attacks:
 
