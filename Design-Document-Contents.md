@@ -13,3 +13,5 @@
 [Enemy Spawning](https://github.com/ehgoodenough/papercut/wiki/Enemy-Spawning)
 
 [Stats Tracking (PlayFab Integration)](https://github.com/ehgoodenough/papercut/wiki/Stats-Tracking-(PlayFab-Integration))
+
+[Boss Design](https://github.com/ehgoodenough/papercut/wiki/Boss-Design)
